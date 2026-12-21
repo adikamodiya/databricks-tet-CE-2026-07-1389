@@ -1,0 +1,12 @@
+# Declarative Automation Bundle — TravelCo TET pipeline (CE/2026/07/1389)
+# Bundle root = this Git folder. Deploy with the bundle editor Deploy action (or `bundle deploy -t dev`).
+bundle:
+  name: travelco_tet_pipeline
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    default: true
+    mode: development
